@@ -1,0 +1,3 @@
+1.git历史
+
+1991年linus开发出linux，用手工diff方式合并代码，2002BitMover公司向linux社区提供免费BitKeeper来管理代码。2005年BitMover公司收回免费使用权限，linus花了一周时间开发出git。2008年，github网站上线。
