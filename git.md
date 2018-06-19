@@ -8,4 +8,6 @@
 
 3.返回到某一个分支 git reset --hard commit id
     返回错误的话可以使用git reflog找到未来分支，然后git reset --hard退回
+
+4.git merge当前分支生成一个新分支，用来merge分支。git rebase 重新整理当前分支的提交，已补丁的方式，重新提交分支
    
