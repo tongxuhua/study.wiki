@@ -10,4 +10,16 @@
     返回错误的话可以使用git reflog找到未来分支，然后git reset --hard退回
 
 4.git merge当前分支生成一个新分支，用来merge分支。git rebase 重新整理当前分支的提交，已补丁的方式，重新提交分支
+
+**# gitlab安装**
+1.国内镜像安装
+编辑文件：vim /etc/yum.repos.d/gitlab.repo
+[gitlab-ce]
+name=Gitlab CE Repository
+baseurl=https://mirrors.tuna.tsinghua.edu.cn/gitlab-ce/yum/el$releasever/
+gpgcheck=0
+enabled=1
+安装 yum install -y gitlab-ce
+
+
    
